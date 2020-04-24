@@ -1,5 +1,5 @@
 
-<pre><code></code></pre>
+***
 **Atores:**
 * Consumidor
 * Atendente
@@ -8,6 +8,9 @@
 * Financeiro
 * Funcionários
 * Franquia
+
+
+***
 
 
 bq. 
