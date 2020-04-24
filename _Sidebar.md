@@ -6,6 +6,5 @@
 * [Atores](https://github.com/Yurisa-thedestroyer/Yurisa/wiki/Atores)
 * [Cenário de negócio](https://github.com/Yurisa-thedestroyer/Yurisa/wiki/Cen%C3%A1rio-de-neg%C3%B3cio)
 * [Diagrama de classes](https://github.com/Yurisa-thedestroyer/Yurisa/wiki/Diagrama-de-classes)
-* [Fontes](https://github.com/Yurisa-thedestroyer/Yurisa/wiki/Fontes)
 * Dicionário de dados
     *  [Classes](https://github.com/Yurisa-thedestroyer/Yurisa/wiki/Classes)
