@@ -1,1 +1,3 @@
 ![](https://www.appexecutable.com/media/user_space/7615d994044e/appicon/USR_appicon_1587743564_9352.png)
+
+[Apresentação do grupo](https://github.com/Yurisa-thedestroyer/Yurisa/wiki/Apresenta%C3%A7%C3%A3o-do-grupo)
