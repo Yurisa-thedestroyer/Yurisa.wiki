@@ -13,3 +13,8 @@
 * **Cardápio**: É uma coletânea de itens, uma lista dos produtos que estão disponíveis para serem importados em um pedido.
 
 * **Promoção**: Desconto do valor que pode estar sobre um pedido ou um item.
+
+> Classe: Elemento abstrato que representa um conjunto de objetos. A classe contém a especificação do objeto; suas características: atributos (características) e métodos (ações / comportamentos).
+
+
+***
